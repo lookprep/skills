@@ -118,9 +118,9 @@ Or, with the GitHub CLI:
 gh skill install lookprep/skills lookprep
 ```
 
-Installing the skill alone does not connect the LookPrep tools. Connect the server as described in
-the [MCP server guide](https://github.com/lookprep/lookprep-mcp#add-it-to-your-assistant), or use
-a plugin above. Without the tools, the skill can still explain and link to lookprep.com pages.
+Installing the skill alone does not connect the LookPrep tools. Add the hosted server
+`https://mcp.lookprep.com/mcp` (Streamable HTTP, no authentication) in your agent's MCP settings,
+or use a plugin above. Without the tools, the skill can still explain and link to lookprep.com pages.
 
 ### Claude (web and desktop)
 
@@ -132,13 +132,6 @@ Connectors**, and members then connect it from **Customize > Connectors**. Once 
 in the Claude mobile apps.
 
 This connects the tools; the skill itself is not added this way.
-
-### A client that only starts local servers
-
-Every manifest here connects the hosted server directly. For a client that can only start a local
-(stdio) server, the npm package
-[`lookprep-mcp`](https://github.com/lookprep/lookprep-mcp#the-npm-bridge) forwards to the same
-hosted server: command `npx`, arguments `-y lookprep-mcp`.
 
 ## Try asking
 
