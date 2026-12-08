@@ -3,6 +3,14 @@
 Every manifest in this repository carries the same version. Claude Code updates an installed
 plugin only when that version changes.
 
+## 1.0.3
+
+Wording only; the skill and the manifests' connection are unchanged.
+
+- The manifest descriptions and the README no longer call the plugin read-only. They say the
+  hosted server's optional Creator tools send one sign-up email and store the request, which the
+  Claude plugin directory requires.
+
 ## 1.0.2
 
 No change to the skill or the manifests' connection.
