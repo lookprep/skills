@@ -3,6 +3,14 @@
 Every manifest in this repository carries the same version. Claude Code updates an installed
 plugin only when that version changes.
 
+## 1.0.4
+
+Wording only; the skill's instructions and the manifests' connection are unchanged.
+
+- The README and the skill's compatibility line no longer suggest the local `npx -y lookprep-mcp`
+  bridge. Every manifest already connects the hosted server, and the Claude plugin directory
+  refuses plugin text that points to a server the plugin does not declare.
+
 ## 1.0.3
 
 Wording only; the skill and the manifests' connection are unchanged.

@@ -2,7 +2,7 @@
 name: lookprep
 description: Use when an adult is preparing for a lip filler or lip flip consultation and wants to understand named lip looks (such as Russian, cupid's bow, heart-shaped or natural lips), compare looks or amounts in mL side by side, see a demo simulation, check LookPrep's prices, or make a simulation of looks on their own face to take to a consultation.
 license: MIT
-compatibility: Works best with the LookPrep MCP server (https://mcp.lookprep.com/mcp, Streamable HTTP, no authentication; or the local bridge npx -y lookprep-mcp). Without it, the skill can still explain and link to lookprep.com pages.
+compatibility: Works best with the LookPrep MCP server (https://mcp.lookprep.com/mcp, Streamable HTTP, no authentication). Without it, the skill can still explain and link to lookprep.com pages.
 ---
 
 # LookPrep: preparing for a lip filler consultation
