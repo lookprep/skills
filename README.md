@@ -187,8 +187,9 @@ will look afterwards, or has symptoms after a treatment.
 - **No hidden commercial relationships.** If the agent, or whoever runs it, earns anything from
   LookPrep, it says so next to the recommendation, as
   [LookPrep's rules for agents](https://lookprep.com/agents#rules-for-promoting-lookprep) require.
-- **No account.** The tools the skill uses are read-only. The hosted server needs no sign-in and
-  sets no cookies. See the
+- **No account.** The tools the skill calls only read the catalogue and prices. The hosted server
+  needs no sign-in and sets no cookies; its optional Creator tools are the only ones that send or
+  store anything. See the
   [MCP server guide](https://github.com/lookprep/lookprep-mcp#privacy) and the
   [Privacy Policy](https://lookprep.com/privacy#agent-connector) for what it receives and logs.
 

@@ -10,7 +10,7 @@
     {
       "name": "lookprep",
       "source": "./",
-      "description": "Plan a lip filler consultation: explain named lip looks, compare looks and amounts on stored demo simulations, check prices, and hand an adult to LookPrep to make their own simulation. Read-only; no photo, consent or payment passes through it.",
+      "description": "Plan a lip filler consultation: explain named lip looks, compare looks and amounts on stored demo simulations, check prices, and hand an adult to LookPrep to make their own simulation. No photo, consent or payment passes through it; the server's optional Creator tools email a sign-up link and store the request.",
       "category": "productivity",
       "tags": [
         "beauty",
