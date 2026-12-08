@@ -3,6 +3,13 @@
 Every manifest in this repository carries the same version. Claude Code updates an installed
 plugin only when that version changes.
 
+## 1.0.1
+
+README only; the skill and the manifests' connection are unchanged.
+
+- The README no longer calls the hosted server read-only: it says the server also lists four
+  Creator tools, one of which sends one email, and that the skill never uses them.
+
 ## 1.0.0
 
 First public release.

@@ -11,14 +11,14 @@
 
 <p align="center">
   An Agent Skill, with plugins for Claude Code, Codex, Cursor and Gemini CLI, that teaches an AI
-  assistant to help an adult prepare for a lip filler consultation using LookPrep's hosted,
-  read-only tools.
+  assistant to help an adult prepare for a lip filler consultation using LookPrep's hosted
+  tools.
 </p>
 
 <p align="center">
   <a href="https://github.com/lookprep/skills/blob/main/LICENSE"><img src="https://img.shields.io/github/license/lookprep/skills?label=licence&color=171718" alt="Licence: MIT"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent%20Skill-lookprep-171718" alt="Agent Skill: lookprep"></a>
-  <a href="https://github.com/lookprep/lookprep-mcp"><img src="https://img.shields.io/badge/MCP-hosted%2C%20read--only-171718" alt="MCP: hosted, read-only"></a>
+  <a href="https://github.com/lookprep/lookprep-mcp"><img src="https://img.shields.io/badge/MCP-hosted-171718" alt="MCP: hosted"></a>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ and not medical advice. Photo-based previews are for adults aged 18 or older.
 With this skill, an assistant explains what named lip looks mean, shows looks and amounts side by
 side on demo simulations, quotes current prices from LookPrep's tools, and hands the person a link
 to make a simulation on their own face. Nothing in this repository runs when you install it: the
-skill is plain-language instructions, the tools are LookPrep's hosted, read-only
+skill is plain-language instructions, the tools are LookPrep's hosted
 [MCP server](https://github.com/lookprep/lookprep-mcp) (`https://mcp.lookprep.com/mcp`), and
 `scripts/` holds only the repository's own checks. To see what the demo simulations look like,
 open the [public demo](https://lookprep.com/demo).
@@ -176,14 +176,19 @@ will look afterwards, or has symptoms after a treatment.
   real result or a real customer.
 - **No photos.** The skill tells the agent never to ask for your photo. The tools cannot receive
   one: their inputs are short ids such as `russian` or `natural`.
-- **No consent, payment details or email through the agent.** The tools accept none of them.
-  You consent yourself on lookprep.com, and payment happens only on LookPrep's checkout page.
+- **No consent or payment details through the agent.** The tools accept neither. You consent
+  yourself on lookprep.com, and payment happens only on LookPrep's checkout page.
+- **One tool sends email, and the skill never uses it.** The hosted server also lists four tools
+  for an agent that acts for a LookPrep Creator. One of them, `register_creator_agent`, sends one
+  email to an address the agent gives. The skill never calls the Creator tools; see the
+  [MCP server guide](https://github.com/lookprep/lookprep-mcp#creator-tools).
 - **No medical advice.** The agent will not say a treatment is safe or suitable for you, and will
   not suggest a product, an amount or a dose. Those decisions belong with a qualified clinician.
 - **No hidden commercial relationships.** If the agent, or whoever runs it, earns anything from
   LookPrep, it says so next to the recommendation, as
   [LookPrep's rules for agents](https://lookprep.com/agents#rules-for-promoting-lookprep) require.
-- **Read-only, no account.** The hosted server needs no sign-in and sets no cookies. See the
+- **No account.** The tools the skill uses are read-only. The hosted server needs no sign-in and
+  sets no cookies. See the
   [MCP server guide](https://github.com/lookprep/lookprep-mcp#privacy) and the
   [Privacy Policy](https://lookprep.com/privacy#agent-connector) for what it receives and logs.
 
