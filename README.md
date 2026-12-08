@@ -40,7 +40,7 @@ side on demo simulations, quotes current prices from LookPrep's tools, and hands
 to make a simulation on their own face. Nothing in this repository runs when you install it: the
 skill is plain-language instructions, the tools are LookPrep's hosted
 [MCP server](https://github.com/lookprep/lookprep-mcp) (`https://mcp.lookprep.com/mcp`), and
-`scripts/` holds only the repository's own checks. To see what the demo simulations look like,
+the repository holds no scripts. To see what the demo simulations look like,
 open the [public demo](https://lookprep.com/demo).
 
 <p align="center">
@@ -206,8 +206,6 @@ The full instructions are in
 | `gemini-extension.json` | Gemini CLI |
 | `assets/icon.svg`, `assets/icon.png` | The plugin icon (SVG for Claude and Cursor; the same artwork as a 512 px PNG for Codex) |
 | `assets/banner-light.webp`, `assets/banner-dark.webp`, `assets/look-*.webp` | The banner (light and dark) and the look illustrations in this README |
-| `assets/lookprep-wordmark.svg`, `assets/lookprep-wordmark-reversed.svg` | The LookPrep wordmark (light and dark) |
-| `scripts/` | The repository's own checks (`bash scripts/check-local.sh`, Node.js 24 or newer). No plugin runs them. |
 
 Every manifest carries the same version, listed in
 [CHANGELOG.md](https://github.com/lookprep/skills/blob/main/CHANGELOG.md). Claude Code updates an
