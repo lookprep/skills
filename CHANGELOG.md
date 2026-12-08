@@ -3,6 +3,14 @@
 Every manifest in this repository carries the same version. Claude Code updates an installed
 plugin only when that version changes.
 
+## 1.0.2
+
+No change to the skill or the manifests' connection.
+
+- The repository no longer ships `scripts/` (its own checks now run from LookPrep's source when a
+  release is made) or the two wordmark SVGs, so it holds only the skill, the manifests, the
+  licence, the documents and images. This meets the Claude plugin directory's file rules.
+
 ## 1.0.1
 
 README only; the skill and the manifests' connection are unchanged.
